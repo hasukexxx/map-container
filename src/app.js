@@ -1,4 +1,4 @@
-export default class Errors {
+export default class ErrorRepository {
   constructor() {
     this.errors = new Map([
       [100, 'Неверный формат запроса'],
